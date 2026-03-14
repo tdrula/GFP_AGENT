@@ -1,0 +1,12 @@
+services:
+  agent:
+    build: .
+    ports:
+      - "3001:3001"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - OLLAMA_URL=http://host.docker.internal:11434
+      - API_BASE=http://host.docker.internal:8888/api
+    volumes:
+      - ./src:/app/src
