@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "npx tsx src/main.ts"
+    "dev": "npx tsx src/main.ts",
+    "php": "npx tsx src/phpMain.ts",
+    "php:review": "npx tsx src/phpMain.ts"
   },
   "keywords": [],
   "author": "",
